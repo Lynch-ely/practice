@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+body{
+    display: flex;
+    justify-content: center;
+    margin-top: 5vh;
+    background-color: rgb(33, 33, 139);
+}
+.container{
+    padding: 1rem;
+    background-color: white;
+    border-radius: 10px;
+}
+.wrapper{
+    margin: 1rem;
+}
+h1{
+    font-size: 24px;
+}
+input{
+    color:  #666666;
+    width: 300px;
+    padding: 0.7rem;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    font-size: 14px;
+    background-color: #dbdbdb; 
+}
+.addBtn{
+    padding: 0.7rem 1rem;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    background-color: rgb(33, 33, 139);
+    color: white;
+}
+.tasks{
+    font-size: 16px;
+}
+.tasks .task{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 0.5rem;
+}
+.tasks .text{
+    flex: 1;
+}
+.filled{
+    color: rgb(33, 33, 139);
+}
+.line{
+    text-decoration: line-through;
+}
